@@ -84,26 +84,26 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130125_26b2bc27.png" group-title="Bóng Đá" , 🟡 22:00 08/12 ⚽ El Geish vs Wadi Degla (Chuối Tây) [HD1] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130125_26b2bc27.png" group-title="Bóng Đá" , 🟡 22:00 08/12 ⚽ El Geish vs Wadi Degla (Chuối Tây) [HD2] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130125_26b2bc27.png" group-title="Bóng Đá" , 🟡 22:00 08/12 ⚽ El Geish vs Wadi Degla (Chuối Tây) [FHD] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png" group-title="Bóng Đá" , 🟡 22:00 08/12 ⚽ Bayern München U19 vs Slavia Praha U19 (Chuối Lửa) [HD1] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" group-title="Bóng Chuyền" , 🟢 14:00 08/12 🏐 Quân Đội vs Thanh Hóa (Chuối Lửa) [HD1] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png" group-title="Bóng Đá" , 🟡 22:00 08/12 ⚽ Bayern München U19 vs Slavia Praha U19 (Chuối Lửa) [HD2] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" group-title="Bóng Chuyền" , 🟢 14:00 08/12 🏐 Quân Đội vs Thanh Hóa (Chuối Lửa) [HD2] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134127_909d7704.png" group-title="Bóng Đá" , 🟡 22:00 08/12 ⚽ Bayern München U19 vs Slavia Praha U19 (Chuối Lửa) [FHD] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" group-title="Bóng Chuyền" , 🟢 14:00 08/12 🏐 Quân Đội vs Thanh Hóa (Chuối Lửa) [FHD] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" group-title="Bóng Chuyền" , 🟡 16:30 08/12 🏐 Quân Đội vs Hà Nội (Chuối Tây) [HD1] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" group-title="Bóng Chuyền" , 🟡 16:30 08/12 🏐 Quân Đội vs Hà Nội (Chuối Tây) [HD2] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20261128_125250_dae39713.jpg" group-title="Bóng Chuyền" , 🟡 16:30 08/12 🏐 Quân Đội vs Hà Nội (Chuối Tây) [FHD] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
