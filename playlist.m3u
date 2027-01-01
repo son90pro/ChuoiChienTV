@@ -1,17 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20261231_024055_d897f16b.png" group-title="Bóng Đá" , 🟡 08:05 01/01 ⚽ Mynavi Sendai vs Albirex Niigata W (Chuối Tây) [HD1] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20261231_024055_d897f16b.png" group-title="Bóng Đá" , 🟡 08:05 01/01 ⚽ Mynavi Sendai vs Albirex Niigata W (Chuối Tây) [HD2] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20261231_024055_d897f16b.png" group-title="Bóng Đá" , 🟡 08:05 01/01 ⚽ Mynavi Sendai vs Albirex Niigata W (Chuối Tây) [FHD] [hls]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130443_a516ed27.png" group-title="Bóng Đá" , 🟡 11:00 01/01 ⚽ Auckland vs Adelaide United (Chuối Lá) [HD1] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
@@ -48,38 +36,50 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130438_eb01dea2.png" group-title="Bóng Đá" , 🟡 15:00 01/01 ⚽ Western Sydney Wanderers vs Macarthur (Chuối Nhỏ) [HD1] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20260128_085928_afcd7c99.png" group-title="Bóng Đá" , 🟡 16:00 01/01 ⚽ Mahar United FC vs Yangon United (Chuối Tây) [HD1] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20260128_085928_afcd7c99.png" group-title="Bóng Đá" , 🟡 16:00 01/01 ⚽ Mahar United FC vs Yangon United (Chuối Tây) [HD2] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20260128_085928_afcd7c99.png" group-title="Bóng Đá" , 🟡 16:00 01/01 ⚽ Mahar United FC vs Yangon United (Chuối Tây) [FHD] [hls]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png" group-title="Bóng Đá" , 🟡 23:30 01/01 ⚽ Al-Nassr vs Al-Hilal Saudi FC (Chuối Nhỏ) [HD1] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130438_eb01dea2.png" group-title="Bóng Đá" , 🟡 15:00 01/01 ⚽ Western Sydney Wanderers vs Macarthur (Chuối Nhỏ) [HD2] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png" group-title="Bóng Đá" , 🟡 23:30 01/01 ⚽ Al-Nassr vs Al-Hilal Saudi FC (Chuối Nhỏ) [HD2] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130438_eb01dea2.png" group-title="Bóng Đá" , 🟡 15:00 01/01 ⚽ Western Sydney Wanderers vs Macarthur (Chuối Nhỏ) [FHD] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png" group-title="Bóng Đá" , 🟡 23:30 01/01 ⚽ Al-Nassr vs Al-Hilal Saudi FC (Chuối Nhỏ) [FHD] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251113_163818_39a845aa.png" group-title="Bóng Rổ" , 🟢 04:00 01/01 🏀 Minnesota Timberwolves vs Denver Nuggets (Chuối Minh) [HD1] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251112_234102_6526a357.png" group-title="Bóng Rổ" , 🟢 08:00 01/01 🏀 New Orleans Pelicans vs Los Angeles Lakers (Chuối Minh) [HD1] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiminh/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251113_163818_39a845aa.png" group-title="Bóng Rổ" , 🟢 04:00 01/01 🏀 Minnesota Timberwolves vs Denver Nuggets (Chuối Minh) [HD2] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251112_234102_6526a357.png" group-title="Bóng Rổ" , 🟢 08:00 01/01 🏀 New Orleans Pelicans vs Los Angeles Lakers (Chuối Minh) [HD2] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoiminhhd/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251113_163818_39a845aa.png" group-title="Bóng Rổ" , 🟢 04:00 01/01 🏀 Minnesota Timberwolves vs Denver Nuggets (Chuối Minh) [FHD] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251112_234102_6526a357.png" group-title="Bóng Rổ" , 🟢 08:00 01/01 🏀 New Orleans Pelicans vs Los Angeles Lakers (Chuối Minh) [FHD] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiminhhd/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251111_171307_d8cb3f18.png" group-title="Bóng Rổ" , 🟢 06:00 01/01 🏀 Sacramento Kings vs Brooklyn Nets (Chuối Lửa) [HD1] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251111_183400_d2019c14.png" group-title="Bóng Rổ" , 🟢 09:00 01/01 🏀 Phoenix Suns vs New York Knicks (Chuối Lửa) [HD1] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251111_171307_d8cb3f18.png" group-title="Bóng Rổ" , 🟢 06:00 01/01 🏀 Sacramento Kings vs Brooklyn Nets (Chuối Lửa) [HD2] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251111_183400_d2019c14.png" group-title="Bóng Rổ" , 🟢 09:00 01/01 🏀 Phoenix Suns vs New York Knicks (Chuối Lửa) [HD2] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251111_171307_d8cb3f18.png" group-title="Bóng Rổ" , 🟢 06:00 01/01 🏀 Sacramento Kings vs Brooklyn Nets (Chuối Lửa) [FHD] [hls]
+#EXTINF:-1 tvg-logo="https://media.chuoichientv.net/media/20251111_183400_d2019c14.png" group-title="Bóng Rổ" , 🟢 09:00 01/01 🏀 Phoenix Suns vs New York Knicks (Chuối Lửa) [FHD] [hls]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
